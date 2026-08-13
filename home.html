@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Trushna Mart - Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="nav-left">
+
+            <button
+                class="icon-btn"
+                id="menuBtn"
+            >
+                ☰
+            </button>
+
+            <div class="logo">
+                🛍️ Trushna Mart
+            </div>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="search-container">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+        </div>
+
+        <div class="nav-actions">
+
+            <button
+                class="nav-icon"
+                id="favoriteBtn"
+            >
+                ❤️
+                <span id="favoriteCount">0</span>
+            </button>
+
+            <button
+                class="nav-icon"
+                id="cartBtn"
+            >
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+            <button
+                class="logout-btn"
+                id="logoutBtn"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- SIDE MENU -->
+
+    <aside id="sideMenu" class="side-menu">
+
+        <button
+            id="closeMenu"
+            class="close-menu"
+        >
+            ✕
+        </button>
+
+        <h2>Trushna Mart</h2>
+
+        <div class="menu-item">
+            🏠 Home
+        </div>
+
+        <div class="menu-item">
+            ❤️ Favorites
+        </div>
+
+        <div class="menu-item">
+            🛒 Cart
+        </div>
+
+        <div class="menu-item">
+            📦 My Orders
+        </div>
+
+        <div class="menu-item">
+            👤 My Profile
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div>
+
+                <span class="offer-tag">
+                    ✨ Special Offer
+                </span>
+
+                <h1>
+                    Shop Smart.<br>
+                    Live Better.
+                </h1>
+
+                <p>
+                    Find everything you need in one place.
+                </p>
+
+                <button
+                    class="shop-now"
+                    onclick="document.getElementById('products').scrollIntoView()"
+                >
+                    Shop Now →
+                </button>
+
+            </div>
+
+            <div class="hero-icon">
+                🛍️
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+
+        <section class="categories">
+
+            <h2>Explore Categories</h2>
+
+            <div class="category-list">
+
+                <button class="category-btn" data-category="all">
+                    🛍️ All
+                </button>
+
+                <button class="category-btn" data-category="electronics">
+                    💻 Electronics
+                </button>
+
+                <button class="category-btn" data-category="fashion">
+                    👕 Fashion
+                </button>
+
+                <button class="category-btn" data-category="accessories">
+                    🎒 Accessories
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+
+        <section
+            class="products-section"
+            id="products"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>Popular Products</h2>
+
+                    <p>
+                        Choose your favorite products
+                    </p>
+
+                </div>
+
+                <span id="productCount"></span>
+
+            </div>
+
+            <div
+                id="productGrid"
+                class="product-grid"
+            >
+            </div>
+
+            <p
+                id="noProducts"
+                class="no-products"
+            >
+                No products found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- CART SIDEBAR -->
+
+    <div
+        id="cartOverlay"
+        class="overlay"
+    ></div>
+
+    <aside
+        id="cartPanel"
+        class="cart-panel"
+    >
+
+        <div class="cart-header">
+
+            <h2>
+                🛒 Your Cart
+            </h2>
+
+            <button
+                id="closeCart"
+                class="close-menu"
+            >
+                ✕
+            </button>
+
+        </div>
+
+        <div
+            id="cartItems"
+            class="cart-items"
+        >
+        </div>
+
+        <div
+            id="emptyCart"
+            class="empty-cart"
+        >
+            🛒
+
+            <h3>
+                Your cart is empty
+            </h3>
+
+            <p>
+                Add some products to continue.
+            </p>
+
+        </div>
+
+
+        <!-- BILL -->
+
+        <div
+            id="billSection"
+            class="bill-section"
+        >
+
+            <h3>
+                Price Details
+            </h3>
+
+            <div class="bill-row">
+
+                <span>
+                    Product Total
+                </span>
+
+                <span id="subtotal">
+                    ₹0
+                </span>
+
+            </div>
+
+            <div class="bill-row">
+
+                <span>
+                    Delivery Fee
+                </span>
+
+                <span id="deliveryFee">
+                    ₹0
+                </span>
+
+            </div>
+
+            <div class="bill-row">
+
+                <span>
+                    Platform Fee
+                </span>
+
+                <span id="platformFee">
+                    ₹0
+                </span>
+
+            </div>
+
+            <div class="bill-row discount">
+
+                <span>
+                    New User Discount
+                </span>
+
+                <span id="newUserDiscount">
+                    -₹0
+                </span>
+
+            </div>
+
+            <div class="bill-row discount">
+
+                <span>
+                    Special Discount
+                </span>
+
+                <span id="specialDiscount">
+                    -₹0
+                </span>
+
+            </div>
+
+            <hr>
+
+            <div class="bill-total">
+
+                <span>
+                    Total Bill
+                </span>
+
+                <span id="totalBill">
+                    ₹0
+                </span>
+
+            </div>
+
+            <button class="checkout-btn">
+                Proceed to Checkout →
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- FAVORITES PANEL -->
+
+    <aside
+        id="favoritePanel"
+        class="favorite-panel"
+    >
+
+        <div class="cart-header">
+
+            <h2>
+                ❤️ Favorites
+            </h2>
+
+            <button
+                id="closeFavorites"
+                class="close-menu"
+            >
+                ✕
+            </button>
+
+        </div>
+
+        <div
+            id="favoriteItems"
+            class="favorite-items"
+        >
+        </div>
+
+    </aside>
+
+
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

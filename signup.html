@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Trushna Mart - Sign Up</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-container">
+
+        <div class="auth-left">
+
+            <div class="brand-logo">🛍️</div>
+
+            <h1>Trushna Mart</h1>
+
+            <p>
+                Create your account and start shopping today.
+            </p>
+
+            <div class="auth-decoration">
+                ✨ &nbsp; 🛍️ &nbsp; 🎁
+            </div>
+
+        </div>
+
+        <div class="auth-card">
+
+            <h2>Create Account</h2>
+
+            <p class="auth-subtitle">
+                Join Trushna Mart today
+            </p>
+
+            <form id="signupForm">
+
+                <div class="input-group">
+
+                    <label for="signupName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="signupName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <small id="nameError"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="signupEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="signupEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <small id="emailError"></small>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="signupPassword">
+                        Password
+                    </label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="show-password"
+                            onclick="togglePassword('signupPassword', this)"
+                        >
+                            👁️
+                        </button>
+
+                    </div>
+
+                    <small id="passwordError"></small>
+
+                </div>
+
+                <div class="password-rules">
+
+                    <p>Password must contain:</p>
+
+                    <span>✓ 9-14 characters</span>
+                    <span>✓ At least one uppercase letter</span>
+                    <span>✓ At least one special character</span>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="show-password"
+                            onclick="togglePassword('confirmPassword', this)"
+                        >
+                            👁️
+                        </button>
+
+                    </div>
+
+                    <small id="confirmPasswordError"></small>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Create Account
+                </button>
+
+                <p id="signupMessage" class="form-message"></p>
+
+            </form>
+
+            <p class="switch-page">
+
+                Already have an account?
+
+                <a href="index.html">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
